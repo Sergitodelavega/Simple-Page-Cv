@@ -20,7 +20,7 @@ It is a great beginner-friendly project for practicing semantic HTML structure a
 
 ## Project URL
 
-View the project here: https://github.com/Sergitodelavega/RoadMap-Projects/tree/634a55f893acdee10f0ef07f46af253fae87f6e8/Simple-Page-Cv
+View the project here: https://roadmap.sh/projects/single-page-cv
 
 ## How to View the Project
 
